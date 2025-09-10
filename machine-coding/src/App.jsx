@@ -1,5 +1,6 @@
 import EvenOdd from './components/EvenOdd'
 import DarkMode from './DarkMode/DarkMode'
+import GetWeekDay from './GetWeekDay/GetWeekDay'
 
 function App() {
   // const [text, setText] = useState("")
@@ -42,7 +43,8 @@ function App() {
         </div>
       ))} */}
 
-      <DarkMode />
+      {/* <DarkMode /> */}
+      <GetWeekDay />
 
     </>
   )
