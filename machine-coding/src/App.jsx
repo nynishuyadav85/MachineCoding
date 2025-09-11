@@ -1,7 +1,8 @@
-import EvenOdd from './components/EvenOdd'
+import EvenOdd from './EvenOdd/EvenOdd'
 import DarkMode from './DarkMode/DarkMode'
 import GetWeekDay from './GetWeekDay/GetWeekDay'
 import ToggleButton from './ToggleButton/ToggleButton'
+import CharacterCounter from './CharacterCounter/CharacterCounter'
 
 function App() {
   // const [text, setText] = useState("")
@@ -46,7 +47,8 @@ function App() {
 
       {/* <DarkMode /> */}
       {/* <GetWeekDay /> */}
-      <ToggleButton />
+      {/* <ToggleButton /> */}
+      <CharacterCounter />
 
     </>
   )
